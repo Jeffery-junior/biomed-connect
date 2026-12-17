@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact BioMed Connect with questions about biomedical engineering.">
+  <title>BioMed Connect | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">BioMed<span>Connect</span></a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero"><div class="container"><p class="eyebrow">GET IN TOUCH</p><h1>Let's start a conversation</h1><p>Have a question or suggestion? Send us a message using the form below.</p></div></section>
+    <section class="section container contact-layout">
+      <div>
+        <p class="eyebrow">CONTACT BIO MED CONNECT</p>
+        <h2>We'd like to hear from you.</h2>
+        <p>This demonstration form validates the information entered in the browser. It does not send or store messages on a server.</p>
+        <div class="contact-note"><h3>Project purpose</h3><p>BioMed Connect is an educational website created to introduce visitors to biomedical engineering and its applications.</p></div>
+      </div>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group"><label for="name">Full name</label><input type="text" id="name" name="name" placeholder="Enter your name" required minlength="2"><small class="error" id="name-error"></small></div>
+        <div class="form-group"><label for="email">Email address</label><input type="email" id="email" name="email" placeholder="you@example.com" required><small class="error" id="email-error"></small></div>
+        <div class="form-group"><label for="subject">Subject</label><select id="subject" name="subject" required><option value="">Choose a subject</option><option>General enquiry</option><option>Biomedical engineering careers</option><option>Website feedback</option></select><small class="error" id="subject-error"></small></div>
+        <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required minlength="10"></textarea><small class="error" id="message-error"></small></div>
+        <button class="button" type="submit">Validate Message</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><p>© <span id="year"></span> BioMed Connect. Educational project.</p><p>Built with HTML, CSS & JavaScript.</p></div></footer>
+</body>
+</html>

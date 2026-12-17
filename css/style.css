@@ -62,6 +62,20 @@ h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); margin-bottom: 18px; }
 .plain-card { padding: 27px; }
 .skill-list { max-width: 760px; margin: 0 auto; padding-left: 24px; }
 .skill-list li { padding: 9px 0; }
+.contact-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 55px; align-items: start; }
+.contact-layout > div > p:not(.eyebrow) { color: var(--muted); }
+.contact-note { margin-top: 30px; padding: 22px; background: var(--pale); border-left: 4px solid var(--teal); border-radius: 6px; }
+.contact-note h3 { margin-bottom: 7px; }
+.contact-note p { margin: 0; color: var(--muted); }
+.contact-form { background: white; padding: 30px; border-radius: 12px; box-shadow: var(--shadow); }
+.form-group { margin-bottom: 18px; }
+.form-group label { display: block; font-weight: 700; margin-bottom: 7px; }
+input, select, textarea { width: 100%; padding: 12px 13px; border: 1px solid #cbd5df; border-radius: 6px; font: inherit; color: var(--text); background: white; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #8ce3dc; border-color: var(--teal); }
+.error { display: block; color: #b42318; min-height: 1.2em; font-size: .84rem; }
+.form-status { font-weight: 700; margin-bottom: 0; }
+.form-status.success { color: #087443; }
+.form-status.failure { color: #b42318; }
 @media (max-width: 760px) {
   .menu-toggle { display: block; }
   .navbar { position: relative; }
@@ -72,4 +86,5 @@ h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); margin-bottom: 18px; }
   .section { padding-top: 58px; padding-bottom: 58px; }
   .highlight-inner { align-items: flex-start; flex-direction: column; }
   .rounded-image { height: 270px; }
+  .contact-form { padding: 22px; }
 }
